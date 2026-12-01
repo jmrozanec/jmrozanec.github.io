@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Jože Martin Rožanec</title><link>https://jmrozanec.github.io/</link><description>Recent content on Jože Martin Rožanec</description><generator>Hugo -- 0.145.0</generator><language>en</language><lastBuildDate>Tue, 13 Oct 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://jmrozanec.github.io/index.xml" rel="self" type="application/rss+xml"/><item><title>Consulting &amp; Collaborations</title><link>https://jmrozanec.github.io/collaborate/</link><pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate><guid>https://jmrozanec.github.io/collaborate/</guid><description>Consulting and academic collaborations.</description></item><item><title>Publications</title><link>https://jmrozanec.github.io/publications/</link><pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate><guid>https://jmrozanec.github.io/publications/</guid><description/></item><item><title>Service</title><link>https://jmrozanec.github.io/service/</link><pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate><guid>https://jmrozanec.github.io/service/</guid><description>Workshops, editorial work, talks, and reviewing.</description></item><item><title>Software</title><link>https://jmrozanec.github.io/software/</link><pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate><guid>https://jmrozanec.github.io/software/</guid><description>&lt;div class="libs">
+&lt;article class="lib lib-cron">
+&lt;div class="lib-media">
+&lt;img class="lib-icon" src="https://jmrozanec.github.io/libraries/cron-utils-cover.png" alt="">
+&lt;/div>
+&lt;div class="lib-body">
+&lt;p class="lib-kicker">Java&lt;/p>
+&lt;h3>cron-utils&lt;/h3>
+&lt;p>Parses, validates, and describes cron expressions, and moves them across date-time libraries. It has more than a thousand GitHub stars and is used by projects including Apache Hive, Apache Pulsar, and Quarkus.&lt;/p>
+&lt;p class="lib-links">&lt;a href="https://github.com/jmrozanec/cron-utils">Code&lt;/a>&lt;a href="https://www.cron-utils.com/">Site&lt;/a>&lt;/p>
+&lt;/div>
+&lt;/article>
+&lt;article class="lib lib-ts2g2">
+&lt;div class="lib-media">
+&lt;img class="lib-icon" src="https://jmrozanec.github.io/libraries/ts2g2-cover.png" alt="">
+&lt;/div>
+&lt;div class="lib-body">
+&lt;p class="lib-kicker">Python&lt;/p>
+&lt;h3>ts2g2&lt;/h3>
+&lt;p>Turns time series into graphs and graphs back into sequences, so a series can sit next to other relational data.&lt;/p>
+&lt;p class="lib-links">&lt;a href="https://github.com/jmrozanec/ts2g2">Code&lt;/a>&lt;a href="https://timeseriestographs.com/">Site&lt;/a>&lt;/p>
+&lt;/div>
+&lt;/article>
+&lt;article class="lib lib-go">
+&lt;div class="lib-media">
+&lt;img class="lib-icon" src="https://jmrozanec.github.io/libraries/go-network.png" alt="">
+&lt;/div>
+&lt;div class="lib-body">
+&lt;p class="lib-kicker">Go&lt;/p>
+&lt;h3>Go-Network&lt;/h3>
+&lt;p>A graph sampling library in Go, for building and sampling complex networks. Written with Matias Rožanec.&lt;/p></description></item></channel></rss>
